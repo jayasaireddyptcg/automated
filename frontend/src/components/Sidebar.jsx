@@ -46,7 +46,7 @@ export const Sidebar = ({ isOpen, onClose, pipeline, history, currentTask, onSel
           'fixed lg:sticky top-0 left-0 h-screen w-[min(19.5rem,calc(100vw-2.5rem))] max-w-full',
           'bg-sky border-r border-sky-mid z-50 lg:z-auto',
           'flex flex-col overflow-hidden',
-          'lg:translate-x-0'
+          'lg:!transform-none'
         )}
       >
         {/* Header */}
